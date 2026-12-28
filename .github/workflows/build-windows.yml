@@ -33,7 +33,7 @@ jobs:
           workspaces: './src-tauri -> target'
 
       - name: Install frontend dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Generate Windows app icons from SVG
         run: npx --yes @tauri-apps/cli@2 icon src-tauri/app-icon.svg --output src-tauri/icons
