@@ -1,0 +1,6 @@
+{
+  "name": "NerdCalci Web",
+  "description": "An offline-first, text-based calculator notebook with live syntax highlighting, variables, unit conversions, calendar-aware dates, custom functions, and cross-file references.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
